@@ -1,0 +1,1 @@
+echo "My name is Asher Cheruiyot" > /home/donasher_47/Development/track_me/my_bio.txt

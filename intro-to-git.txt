@@ -1,0 +1,32 @@
+# Introduction to Git and GitHub
+
+## What is Git?
+Git is a distributed version control system that allows developers to track changes in their code, collaborate with others, and manage project history. It was created by Linus Torvalds in 2005 and is widely used in software development.
+
+Key features:
+- Tracks changes to files over time.
+- Supports branching and merging for parallel development.
+- Enables collaboration through repositories.
+
+## What is GitHub?
+GitHub is a web-based platform that hosts Git repositories. It provides tools for collaboration, issue tracking, and project management. Acquired by Microsoft in 2018, it's the largest host of source code in the world.
+
+Key features:
+- Remote repository hosting.
+- Pull requests for code reviews.
+- Integration with CI/CD tools.
+
+## Basic Git Commands
+- `git init`: Initialize a new repository.
+- `git add <file>`: Stage changes for commit.
+- `git commit -m "message"`: Commit staged changes.
+- `git push`: Upload local commits to a remote repository.
+- `git pull`: Download and merge changes from a remote repository.
+
+## Getting Started
+1. Install Git from git-scm.com.
+2. Create a GitHub account at github.com.
+3. Clone a repository: `git clone <repository-url>`.
+4. Make changes, commit, and push.
+
+For more details, refer to the official Git documentation or GitHub guides.
